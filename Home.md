@@ -1,4 +1,4 @@
-# Welcome to the Descended Angel wiki!
+# Welcome to the Descended Angel Wiki!
 
 This will have documentation for the basic features of the Mod; **Altar Rites**, **Sacred Writings**, **Config Options**.
 
