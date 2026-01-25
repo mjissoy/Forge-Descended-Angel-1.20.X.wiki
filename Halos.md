@@ -1,4 +1,4 @@
-### This page exists to explain the halos that are added by Descended Angel, and what they do.
+### Basics
 
 Currently, all the halos can be equipped in the custom halo slot added by the mod using Curios API. When equipped, the halos grant 4 buffs. The basic ones are an increase in health, and an increase in armor. The halos also increase healing while they are equipped, and increase the damage the Player does against the undead.
 
