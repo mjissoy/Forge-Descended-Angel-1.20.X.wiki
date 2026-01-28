@@ -37,3 +37,5 @@ This Sacred Writing type allows a sacred writing to summon entities upon use. An
 Modpack creators and server owners can add Sacred Writings using a datapack or custom mod. Sacred Writing JSON files can be placed in any valid datapack location, for example: `<instance>/datapacks/<packname>/data/<namespace>/sacred_writs/`. This also works for mods, as they can be placed in: `src/main/resources/data/<your_modid>/sacred_writs/`.
 
 Once added, the writings will be loaded automatically when the world starts or when /reload is run.
+
+## KubeJS
