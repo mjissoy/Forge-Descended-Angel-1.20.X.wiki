@@ -46,11 +46,20 @@ Sacred Writs are datapack JSON files loaded from: `data/<namespace>/sacred_writs
 With KubeJS: `kubejs/server_scripts/descendedangel`
 
 #### Helpers
+There is a template for the sacred writing and the altar rite in `kubejs_templates/server_scripts/sacred_writ_example_and_recipe.js`
+
+Add a new sacred writing
 ```
 addSacredWrit("kubejs:holy_rain", {
   type: "descendedangel:weather",
   weather: "rain",
   duration: 24000,
   display: { name: "Scripture of Rain", tooltip: ["Calls forth holy rain."] }
-})```
+})
+```
+
+
+Add a sacred writing to an altar rite
+```
 result: sacredWrit("kubejs:holy_rain", 1)
+```
