@@ -44,3 +44,12 @@ This is an template structure for an Altar Rite recipe Json:
 `"ring" : []` --> This is the ring of items around the Core in the Altar GUI, which is where the materials for the Rite are placed. The stacks are limited to one item per slot. The order of the slots is clockwise, with the first slot being the topmost slot of the ring. Top, top-right, right, bottom-right, bottom, bottom-left, left, top-left. To specify if a slot is empty, use `"empty" : "true"` in the place of `"item" : ""`, as shown in the example.
 
 `"result" : {"item" : "", "count" : X}` --> This is the section of the Json that specifies the result of the Rite, and the count is how many items are returned. These are placed in the core slot of the Altar GUI after the Rite is completed.
+
+## KubeJS Support
+
+Example KubeJS scripts for `descendedangel:altar_rite` recipes
+are provided in:
+
+```kubejs_templates/server_scripts/```
+
+Copy these into your instance’s `kubejs/server_scripts/` folder. There is also a helper provided, to simplify writing the ring part of the altar rite. Another not is that display_type does not need to be specified, as there is a default that will appear if not manually added.
