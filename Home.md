@@ -3,6 +3,7 @@
 This will have documentation for the basic features of the Mod; **Altar Rites**, **Sacred Writings**, **Config Options**.
 
 ### For Players
+* [[Roadmap]]
 * [[Halos]]
 * [[Wings]]
 * [[Structures]]
