@@ -38,4 +38,19 @@ Modpack creators and server owners can add Sacred Writings using a datapack or c
 
 Once added, the writings will be loaded automatically when the world starts or when /reload is run.
 
-## KubeJS
+## KubeJS Support
+Definition Location
+
+Sacred Writs are datapack JSON files loaded from: `data/<namespace>/sacred_writs/<id>.json`
+
+With KubeJS: `kubejs/server_scripts/descendedangel`
+
+#### Helpers
+```
+addSacredWrit("kubejs:holy_rain", {
+  type: "descendedangel:weather",
+  weather: "rain",
+  duration: 24000,
+  display: { name: "Scripture of Rain", tooltip: ["Calls forth holy rain."] }
+})```
+result: sacredWrit("kubejs:holy_rain", 1)
