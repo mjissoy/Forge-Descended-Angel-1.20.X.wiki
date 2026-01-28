@@ -18,3 +18,4 @@ After spending time in a Minecraft world, Players will start to discover mobs wi
 
 ## Dependencies
 Descended Angel requires Curios API by Theillusivec4, and Geckolib.
+* It is recommended to play this mod with JEI or EMI or REI installed.
