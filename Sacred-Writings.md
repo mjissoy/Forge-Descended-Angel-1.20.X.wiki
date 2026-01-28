@@ -33,6 +33,38 @@ This Sacred Writing type allows a sacred writing to summon entities upon use. An
 
 ### Spawn Structure
 
+This Sacred Writing type allows a sacred writing to spawn a structure upon use. An example is the spawn_ruined_portal sacred writing.
+```
+{
+  "type": "descendedangel:spawn_structure",
+  "mode": "command",
+  "structure": "minecraft:ruined_portal",
+  "offset": [0, 0, 24],
+
+  "display": {
+    "name": "Scripture of Descent",
+    "tooltip": [
+      "Calls forth a doorway to the land surrounding Hell."
+    ]
+  }
+}
+```
+`"structure" : ""` -->
+The structure to spawn. This must be a valid structure ID registered in the game (vanilla or modded).
+
+`"mode" : ""` -->
+Determines how the structure is placed.
+* `"command"`: Places the structure using Minecraft’s internal command-style placement logic (similar to /place structure). This mode ignores rotation and mirroring options.
+* `"template"`: Places the structure using the structure template system. This mode supports rotation, mirroring, and optional entity inclusion. (default)
+
+`"offset" : [x, y, z]` -->
+An integer array that offsets the structure’s spawn position relative to the player.
+`x → East/West offset`
+`y → Vertical offset`
+`z → North/South offset`
+This is commonly used to prevent structures from spawning directly on top of the player.
+
+
 ### Adding New Sacred Writings
 Modpack creators and server owners can add Sacred Writings using a datapack or custom mod. Sacred Writing JSON files can be placed in any valid datapack location, for example: `<instance>/datapacks/<packname>/data/<namespace>/sacred_writs/`. This also works for mods, as they can be placed in: `src/main/resources/data/<your_modid>/sacred_writs/`.
 
