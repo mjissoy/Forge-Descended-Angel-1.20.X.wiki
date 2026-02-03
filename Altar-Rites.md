@@ -52,4 +52,4 @@ are provided in:
 
 ```kubejs_templates/server_scripts/```
 
-Copy these into your instance’s `kubejs/server_scripts/` folder. There is also a helper provided, to simplify writing the ring part of the altar rite. Another not is that display_type does not need to be specified, as there is a default that will appear if not manually added.
+Copy these into your instance’s `kubejs/server_scripts/` folder as `descendedangel`. There is also a helper provided, to simplify writing the ring part of the altar rite. Another not is that display_type does not need to be specified, as there is a default that will appear if not manually added.
