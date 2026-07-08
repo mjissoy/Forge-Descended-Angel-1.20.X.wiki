@@ -1,5 +1,7 @@
 # Welcome to the Descended Angel Wiki!
 
+# OUTDATED AND NEEDS TO BE REDONE ([[Altar Rites]] and [[Sacred Writings]] still work the same).
+
 This will have documentation for the basic features of the Mod; **Altar Rites**, **Sacred Writings**, **Config Options**.
 
 ### For Players
